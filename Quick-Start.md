@@ -1,3 +1,4 @@
+## Prerequisites
 To get set up developing on Dooly, you'll need Rust:
 
 ```
@@ -10,4 +11,11 @@ You'll also need a few global packages installed:
 cargo install diesel_cli --no-default-features --features sqlite
 ```
 
-Next, you'll need to set up your database. See Database for this.
+## Database setup
+Next, you'll need to set up your database. See [Database Setup + Management](https://github.com/JakenHerman/dooly/wiki/Database-Setup---Management) for this.
+
+## Running the server
+To run the Rocket server, run `cargo run`.
+
+## Testing
+Tests are provided in `tests/`. To run them, use `cargo test`.
