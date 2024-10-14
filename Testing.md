@@ -1,3 +1,6 @@
+## Cargo
+Most of the routes and functionality have cargo tests associated. To run these tests, use `cargo test`. To run a specific test, like `get_todos`, run `cargo test --test get_todos`.
+
 ## Insomnia API Collection
 
 You can use our Insomnia collection for easier API testing. To import it into Insomnia:
